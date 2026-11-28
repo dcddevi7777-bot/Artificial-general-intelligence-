@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nexus AI Assistant",
+  "description": "An all-in-one productivity hub featuring AI chat, specialized tools, and premium features for a smarter mobile experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
